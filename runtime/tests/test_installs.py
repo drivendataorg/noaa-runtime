@@ -18,8 +18,13 @@ packages = [
     "xgboost",
     # ADD ADDITIONAL REQUIREMENTS BELOW HERE #
     ##########################################
-    "keras"
     "statsmodels"
+    "tensorflow_addons",
+    "keras",
+    "cloudpickle",
+    "tsfresh",
+    "pytorch_lightning",
+    "catboost"
 ]
 
 for package in packages:
